@@ -1,0 +1,6 @@
+{
+  "name": "EscrituraFlow — Controle Fiscal",
+  "description": "Painel de controle e acompanhamento de escrituração fiscal municipal e estadual com gráficos em tempo real, central de empresas e exportação para PDF e Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,41 @@
+=====================================================================
+ESCRITURAFLOW - COMO USAR DIRETAMENTE NO SEU COMPUTADOR (WINDOWS)
+=====================================================================
+
+1. BAIXAR E EXTRAIR O PROJETO
+   - No Google AI Studio, clique na opcao de baixar / exportar os arquivos
+     do projeto (Download ZIP).
+   - Extraia o arquivo ZIP para uma pasta fixa no seu computador,
+     por exemplo: C:\EscrituraFlow
+
+2. INSTALAR O NODE.JS (APENAS NA 1a VEZ)
+   - Acesse: https://nodejs.org
+   - Baixe e instale a versao marcada como "LTS".
+   - Clique em Next / Avancar ate finalizar.
+
+3. ABRIR O PROGRAMA COM UM DUPLO CLIQUE
+   - Abra a pasta C:\EscrituraFlow
+   - De um duplo clique no arquivo:
+       Iniciar-EscrituraFlow.bat
+   - Na primeira vez, ele vai instalar os pacotes e preparar o programa
+     (pode levar cerca de 1 minuto).
+   - Nas proximas vezes, abrira em cerca de 1 segundo e abrira o
+     navegador automaticamente em: http://localhost:3000
+   - Mantenha a janela preta aberta enquanto estiver usando o sistema.
+
+4. CRIAR ATALHO NA AREA DE TRABALHO (OPCIONAL)
+   - De um duplo clique em: Criar-Atalho-Desktop.bat
+   - Um atalho chamado "EscrituraFlow" aparecera na sua Area de Trabalho.
+   - Dica: No Edge ou Chrome, voce tambem pode clicar no menu do navegador
+     -> "Aplicativos" -> "Instalar este site como aplicativo" para abrir
+     em janela propria sem barra de endereco.
+
+5. SE VOCE JA CADASTROU EMPRESAS AQUI NO AI STUDIO:
+   - Os dados ficam salvos localmente no navegador vinculados ao endereco
+     que voce abriu (AI Studio vs http://localhost:3000).
+   - Para levar seus dados para o PC:
+     a) No AI Studio, va em "Central de Empresas" -> "Backup JSON".
+     b) Abra o sistema no seu PC (http://localhost:3000).
+     c) Va em "Central de Empresas" -> "Restaurar JSON" e selecione o arquivo.
+
+=====================================================================
